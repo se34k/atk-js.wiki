@@ -1,1 +1,1 @@
-&copy;2021 The ATKjs contributors
+&copy;2021 The ATKjs authors
