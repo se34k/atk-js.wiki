@@ -1,0 +1,20 @@
+This is where a general description of the documented component goes. This short paragraph should include features, defining properties and (optionally) a simple example of a common use case for this component.
+
+## Usage
+If there are any uncommon things to note when using this component, they should be listed and explained here. <br>
+`It is recommended to use code samples wherever possible`
+
+## Functions
+|Function name |Parameters |Explanation |
+--- | --- | ---
+|`you()`|`should, list, all`|functions of this component in this table|
+|`please()`|`also, explain, what`|each function listed here does|
+
+## Flags
+In case this component makes use of any flags, list them here in the following format:
+|Flag |Values |Explanation|
+--- | --- | ---
+|`hide-icon-on-focus`|`true`<br>`false`|If this flag is set to true, the icon is hidden as soon as this input is focused
+
+## Pictures
+If you want to, you can include pictures of the documented component here.
