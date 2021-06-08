@@ -45,3 +45,10 @@ let baseComponent = new AtkBaseComponent();
 
 ## Flags
 This component does not make use of any flags.
+
+## Events
+|Event name |Event description
+--- | ---
+|click|Triggered when this component's HTMLNode fires the `click` event|
+|dblclick|Triggered when this component's HTMLNode fires the `dblclick` event|
+|contextmenu|Triggered when this component's HTMLNode fires the `contextmenu` event|
