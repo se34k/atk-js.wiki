@@ -1,6 +1,6 @@
 AtkEventComponent is the most basic component of ATK. It provides simple functions to add, remove and trigger event listeners. As JavaScript's EventListeners only work with HTML nodes, ATK implements its own event listener API. ATK event listeners can be set to be triggered each time an event is triggered or only once.
 
-AtkBaseComponent (and therefore, every other ATK component) extends the AtkEventComponent class and can therefore be used to set and trigger events and event listeners.
+[AtkBaseComponent](https://github.com/se34k/atk-js/wiki/AtkBaseComponent) (and therefore every other ATK component) extends the AtkEventComponent class and can therefore be used to set and trigger events and event listeners.
 
 ## Usage
 AtkEventComponent does not require any parameters when calling its constructor. <br>
