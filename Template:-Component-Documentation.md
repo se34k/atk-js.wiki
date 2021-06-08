@@ -16,5 +16,8 @@ In case this component makes use of any flags, list them here in the following f
 --- | --- | ---
 |`hide-icon-on-focus`|`true`<br>`false`|If this flag is set to true, the icon is hidden as soon as this input is focused
 
+## Examples
+Explain how to achieve a certain goal using this component with code samples here.
+
 ## Pictures
 If you want to, you can include pictures of the documented component here.
